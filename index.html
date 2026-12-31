@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4a1029">
+  <meta name="description" content="رسالة حب إلى يويو بمناسبة قدوم عام ٢٠٢٧">
+  <title>يويو نن عيني ❤️</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --rose: #ff9fbd;
+      --pink: #f65d91;
+      --cream: #fff3f5;
+      --wine: #3a0c24;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      overflow-x: hidden;
+      color: var(--cream);
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background:
+        radial-gradient(ellipse at 15% 15%, rgb(241 91 142 / 24%), transparent 34rem),
+        radial-gradient(ellipse at 85% 85%, rgb(125 20 62 / 42%), transparent 38rem),
+        linear-gradient(145deg, #210b1a 0%, #57142f 48%, #2c0c21 100%);
+    }
+
+    body::before,
+    body::after {
+      position: fixed;
+      z-index: -1;
+      width: 22rem;
+      height: 22rem;
+      border: 1px solid rgb(255 191 210 / 11%);
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+
+    body::before {
+      top: -12rem;
+      right: -8rem;
+      box-shadow: 0 0 0 2.5rem rgb(255 191 210 / 3%), 0 0 0 5rem rgb(255 191 210 / 2%);
+    }
+
+    body::after {
+      bottom: -16rem;
+      left: -12rem;
+      width: 28rem;
+      height: 28rem;
+      box-shadow: 0 0 0 3rem rgb(255 191 210 / 3%), 0 0 0 6rem rgb(255 191 210 / 2%);
+    }
+
+    .heart-sky,
+    .celebration {
+      position: fixed;
+      z-index: 0;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -3rem;
+      color: var(--rose);
+      opacity: 0;
+      filter: drop-shadow(0 0 10px rgb(255 116 163 / 55%));
+      animation: float-up linear infinite;
+    }
+
+    @keyframes float-up {
+      0% {
+        opacity: 0;
+        transform: translate3d(0, 0, 0) rotate(-12deg) scale(.7);
+      }
+      12% {
+        opacity: .7;
+      }
+      85% {
+        opacity: .45;
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(2.5rem, -112vh, 0) rotate(24deg) scale(1.15);
+      }
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      min-height: 100vh;
+      place-items: center;
+      padding: 3rem 1.25rem;
+    }
+
+    .love-card {
+      position: relative;
+      width: min(100%, 45rem);
+      padding: clamp(2rem, 6vw, 4rem);
+      overflow: hidden;
+      text-align: center;
+      background: linear-gradient(145deg, rgb(255 238 243 / 11%), rgb(255 221 232 / 5%));
+      border: 1px solid rgb(255 218 230 / 27%);
+      border-radius: 2rem;
+      box-shadow: 0 2rem 6rem rgb(13 3 10 / 42%), inset 0 1px rgb(255 255 255 / 14%);
+      backdrop-filter: blur(15px);
+      animation: card-arrive 1s cubic-bezier(.2, .75, .25, 1) both;
+    }
+
+    .love-card::before {
+      position: absolute;
+      top: 0;
+      right: 12%;
+      left: 12%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgb(255 210 225 / 80%), transparent);
+      content: "";
+    }
+
+    @keyframes card-arrive {
+      from {
+        opacity: 0;
+        transform: translateY(1.5rem) scale(.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .eyebrow {
+      margin: 0 0 1.2rem;
+      color: #ffd2e0;
+      font-size: .9rem;
+      letter-spacing: .12em;
+    }
+
+    h1 {
+      margin: 0;
+      color: #fff2f6;
+      font-size: clamp(2.5rem, 9vw, 4.7rem);
+      font-weight: 700;
+      line-height: 1.25;
+      text-shadow: 0 0 14px rgb(255 139 177 / 65%), 0 0 42px rgb(245 76 132 / 42%);
+    }
+
+    .subtitle {
+      margin: 1rem 0 1.75rem;
+      color: #ffd9e5;
+      font-size: clamp(1.05rem, 3vw, 1.3rem);
+      line-height: 1.9;
+    }
+
+    .year {
+      display: inline-block;
+      margin-bottom: 1.8rem;
+      color: #ffe4a8;
+      font-size: clamp(2.5rem, 10vw, 4.5rem);
+      font-weight: 800;
+      letter-spacing: .08em;
+      line-height: 1;
+      text-shadow: 0 0 12px rgb(255 211 135 / 65%), 0 0 32px rgb(255 115 147 / 40%);
+    }
+
+    .message-button {
+      display: inline-flex;
+      min-height: 3.5rem;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      padding: .8rem 1.65rem;
+      color: #57142f;
+      font: inherit;
+      font-size: 1.05rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #ffe0e9, #ffabc5);
+      border: 1px solid rgb(255 255 255 / 62%);
+      border-radius: 999px;
+      box-shadow: 0 8px 26px rgb(239 78 132 / 28%);
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .message-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgb(239 78 132 / 43%);
+    }
+
+    .message-button:focus-visible {
+      outline: 3px solid #fff3f5;
+      outline-offset: 4px;
+    }
+
+    .letter {
+      margin-top: 2.2rem;
+      padding: clamp(1.25rem, 4vw, 2rem);
+      text-align: right;
+      background: rgb(37 7 23 / 34%);
+      border: 1px solid rgb(255 210 225 / 21%);
+      border-radius: 1.25rem;
+      animation: letter-open .65s ease both;
+    }
+
+    .letter[hidden] {
+      display: none;
+    }
+
+    @keyframes letter-open {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .letter h2 {
+      margin: 0 0 1rem;
+      color: #ffc0d3;
+      font-size: 1.35rem;
+    }
+
+    .letter p {
+      margin: 0 0 .9rem;
+      color: #fff0f4;
+      font-size: 1.05rem;
+      line-height: 2.1;
+    }
+
+    .letter .signoff {
+      margin: 1.25rem 0 0;
+      color: #ffd6e2;
+      font-weight: 700;
+    }
+
+    .celebration-year {
+      position: absolute;
+      top: 44%;
+      left: 50%;
+      color: #ffe7b0;
+      font-size: clamp(4rem, 18vw, 10rem);
+      font-weight: 900;
+      line-height: 1;
+      opacity: 0;
+      text-shadow: 0 0 20px #ff8cad, 0 0 70px #ffbb72;
+      transform: translate(-50%, -50%) scale(.35);
+      animation: year-pop 1.8s ease-out forwards;
+    }
+
+    @keyframes year-pop {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(.35) rotate(-8deg);
+      }
+      18% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1.08) rotate(2deg);
+      }
+      35% {
+        transform: translate(-50%, -50%) scale(1) rotate(0);
+      }
+      75% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -70%) scale(1.16);
+      }
+    }
+
+    .confetti {
+      position: absolute;
+      top: -1rem;
+      width: var(--size);
+      height: calc(var(--size) * 1.7);
+      background: var(--color);
+      border-radius: 2px;
+      opacity: .95;
+      animation: confetti-fall var(--duration) cubic-bezier(.25, .6, .45, .95) forwards;
+    }
+
+    @keyframes confetti-fall {
+      to {
+        opacity: 0;
+        transform: translate3d(var(--drift), 110vh, 0) rotate(var(--spin));
+      }
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (max-width: 480px) {
+      main {
+        padding: 1.25rem .9rem;
+      }
+
+      .love-card {
+        padding: 2.25rem 1.25rem;
+        border-radius: 1.5rem;
+      }
+
+      .letter {
+        margin-top: 1.7rem;
+      }
+
+      .letter p {
+        font-size: 1rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="heart-sky" id="heartSky" aria-hidden="true"></div>
+  <div class="celebration" id="celebration" aria-hidden="true"></div>
+
+  <main>
+    <section class="love-card" aria-labelledby="pageTitle">
+      <p class="eyebrow">إلى أجمل حكاية في عمري</p>
+      <h1 id="pageTitle">يويو نن عيني ❤️</h1>
+      <p class="subtitle">سنة جديدة تبدأ… وأجمل أمنياتي إنك تفضلي فيها قريبة من قلبي</p>
+      <div class="year" aria-label="عام ٢٠٢٧">٢٠٢٧</div>
+
+      <div>
+        <button class="message-button" id="messageButton" type="button" aria-expanded="false" aria-controls="loveLetter">
+          افتحي رسالتك ❤️
+        </button>
+      </div>
+
+      <article class="letter" id="loveLetter" aria-labelledby="letterTitle" hidden>
+        <h2 id="letterTitle">حبيبتي يويو،</h2>
+        <p>مع أول لحظات عام ٢٠٢٧، حبيت أقولك إن وجودك في حياتي هو أجمل هدية وأحنّ حكاية. كل سنة وإنتِ ضحكتي اللي بتنور أيامي، وقلبي اللي بيختارك كل مرة.</p>
+        <p>يا رب السنة الجديدة تجيبلك فرح على قد طيبة قلبك، وتحققلك كل اللي بتتمنيه. أتمنى نعيش فيها لحظات حلوة كتير، ونفضل دايمًا سند وفرحة لبعض.</p>
+        <p>كل سنة وإنتِ حبيبتي، وأقرب الناس لقلبي… وكل سنة وحبّي ليكي بيكبر أكتر. سنة ٢٠٢٧ أحلى عشان إنتِ فيها ❤️</p>
+        <p class="signoff">بحبك قد الدنيا كلها،<br>وكل سنة وإنتِ نن عيني ❤️</p>
+      </article>
+      <p class="sr-only" id="announcement" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script>
+    const heartSky = document.getElementById("heartSky");
+    const celebration = document.getElementById("celebration");
+    const messageButton = document.getElementById("messageButton");
+    const loveLetter = document.getElementById("loveLetter");
+    const announcement = document.getElementById("announcement");
+    const heartSymbols = ["♥", "♡", "❤"];
+
+    for (let i = 0; i < 22; i += 1) {
+      const heart = document.createElement("span");
+      heart.className = "floating-heart";
+      heart.textContent = heartSymbols[i % heartSymbols.length];
+      heart.style.left = `${Math.random() * 100}%`;
+      heart.style.fontSize = `${14 + Math.random() * 23}px`;
+      heart.style.animationDuration = `${12 + Math.random() * 15}s`;
+      heart.style.animationDelay = `${Math.random() * -24}s`;
+      heartSky.append(heart);
+    }
+
+    function celebrate() {
+      celebration.replaceChildren();
+
+      const year = document.createElement("span");
+      year.className = "celebration-year";
+      year.textContent = "٢٠٢٧";
+      celebration.append(year);
+
+      const colors = ["#ffd166", "#ff8fb1", "#fff1a8", "#f7a8ff", "#fff5f7"];
+      for (let i = 0; i < 90; i += 1) {
+        const piece = document.createElement("span");
+        const size = 5 + Math.random() * 8;
+        piece.className = "confetti";
+        piece.style.left = `${Math.random() * 100}%`;
+        piece.style.setProperty("--size", `${size}px`);
+        piece.style.setProperty("--color", colors[i % colors.length]);
+        piece.style.setProperty("--duration", `${2 + Math.random() * 2.2}s`);
+        piece.style.setProperty("--drift", `${(Math.random() - .5) * 220}px`);
+        piece.style.setProperty("--spin", `${Math.random() * 900 - 450}deg`);
+        piece.style.animationDelay = `${Math.random() * .45}s`;
+        celebration.append(piece);
+      }
+
+      window.setTimeout(() => celebration.replaceChildren(), 5000);
+    }
+
+    messageButton.addEventListener("click", () => {
+      const opening = loveLetter.hidden;
+      loveLetter.hidden = !opening;
+      messageButton.setAttribute("aria-expanded", String(opening));
+      messageButton.textContent = opening ? "اقفلي رسالتك 💗" : "افتحي رسالتك ❤️";
+      announcement.textContent = opening ? "رسالتك الجميلة اتفتحت. كل سنة وإنتِ طيبة يا يويو!" : "تم إغلاق الرسالة.";
+
+      if (opening) {
+        celebrate();
+      }
+    });
+  </script>
+</body>
+</html>
